@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+.env.local
+*.local
+coverage/
+dist/
+out/
+tmp/
