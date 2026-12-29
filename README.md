@@ -1,0 +1,1 @@
+Pulls subtitle service logrotate paths from a SQLite database, executes dry-run checks, and prints plain TSV to stdout with no color by default.
