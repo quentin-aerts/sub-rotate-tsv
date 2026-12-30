@@ -1,0 +1,6 @@
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
+
+# POLL_INTERVAL_MS=52245
